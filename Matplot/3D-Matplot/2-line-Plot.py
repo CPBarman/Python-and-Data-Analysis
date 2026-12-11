@@ -181,6 +181,13 @@ plt.show()
 
 #--------------------------------------------------#
 # Structure-8: Complete 3D Line Plot
+
+# The ax.view_init() function is used to view 3D graphs from different angles in Matplotlib.
+# ax.view_init(elev=None, azim=None, roll=None)
+
+# elev	  Controls the vertical viewing angle.	            0, 30, 90
+# azim	  Controls the horizontal viewing angle.	        0, 45, 90, 180
+# roll	  Rotates the view around the viewing direction.  	0, 45, 90
 #--------------------------------------------------#
 
 import matplotlib.pyplot as plt
