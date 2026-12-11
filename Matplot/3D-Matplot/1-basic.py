@@ -1,11 +1,5 @@
 #--------------------------------------------------#
 # Structure-1: Creating 3D Axes
-#
-# import matplotlib.pyplot as plt
-# fig = plt.figure()
-# ax = fig.add_subplot(111, projection='3d')
-#
-# plt.show()
 #--------------------------------------------------#
 
 import matplotlib.pyplot as plt
